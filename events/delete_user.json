@@ -1,0 +1,39 @@
+{
+  "httpMethod": "DELETE",
+  "resource": "/products/{id}",
+  "path": "/products/1",
+  "pathParameters": {
+    "id": "1"
+  },
+  "queryStringParameters": null,
+  "multiValueQueryStringParameters": null,
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Host": "localhost",
+    "User-Agent": "curl/8.4.0"
+  },
+  "multiValueHeaders": {
+    "Accept": ["application/json"],
+    "Content-Type": ["application/json"]
+  },
+  "body": null,
+  "isBase64Encoded": false,
+  "stageVariables": null,
+  "requestContext": {
+    "accountId": "123456789012",
+    "apiId": "localtest",
+    "httpMethod": "DELETE",
+    "identity": {
+      "sourceIp": "127.0.0.1",
+      "userAgent": "curl/8.4.0"
+    },
+    "path": "/products/1",
+    "protocol": "HTTP/1.1",
+    "requestId": "local-test-delete-product-1",
+    "requestTime": "03/Apr/2026:00:00:00 +0000",
+    "resourceId": "delete-product-resource",
+    "resourcePath": "/products/{id}",
+    "stage": "Prod"
+  }
+}

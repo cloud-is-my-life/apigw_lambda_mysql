@@ -1,0 +1,43 @@
+{
+  "httpMethod": "GET",
+  "resource": "/products",
+  "path": "/products",
+  "pathParameters": null,
+  "queryStringParameters": {
+    "limit": "10",
+    "offset": "0"
+  },
+  "multiValueQueryStringParameters": {
+    "limit": ["10"],
+    "offset": ["0"]
+  },
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Host": "localhost",
+    "User-Agent": "curl/8.4.0"
+  },
+  "multiValueHeaders": {
+    "Accept": ["application/json"],
+    "Content-Type": ["application/json"]
+  },
+  "body": null,
+  "isBase64Encoded": false,
+  "stageVariables": null,
+  "requestContext": {
+    "accountId": "123456789012",
+    "apiId": "localtest",
+    "httpMethod": "GET",
+    "identity": {
+      "sourceIp": "127.0.0.1",
+      "userAgent": "curl/8.4.0"
+    },
+    "path": "/products",
+    "protocol": "HTTP/1.1",
+    "requestId": "local-test-get-products",
+    "requestTime": "03/Apr/2026:00:00:00 +0000",
+    "resourceId": "get-products-resource",
+    "resourcePath": "/products",
+    "stage": "Prod"
+  }
+}

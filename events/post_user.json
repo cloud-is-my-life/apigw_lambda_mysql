@@ -1,0 +1,37 @@
+{
+  "httpMethod": "POST",
+  "resource": "/products",
+  "path": "/products",
+  "pathParameters": null,
+  "queryStringParameters": null,
+  "multiValueQueryStringParameters": null,
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Host": "localhost",
+    "User-Agent": "curl/8.4.0"
+  },
+  "multiValueHeaders": {
+    "Accept": ["application/json"],
+    "Content-Type": ["application/json"]
+  },
+  "body": "{\"name\": \"MacBook Pro 14\", \"price\": 2490000, \"stock\": 5}",
+  "isBase64Encoded": false,
+  "stageVariables": null,
+  "requestContext": {
+    "accountId": "123456789012",
+    "apiId": "localtest",
+    "httpMethod": "POST",
+    "identity": {
+      "sourceIp": "127.0.0.1",
+      "userAgent": "curl/8.4.0"
+    },
+    "path": "/products",
+    "protocol": "HTTP/1.1",
+    "requestId": "local-test-post-product",
+    "requestTime": "03/Apr/2026:00:00:00 +0000",
+    "resourceId": "post-products-resource",
+    "resourcePath": "/products",
+    "stage": "Prod"
+  }
+}
